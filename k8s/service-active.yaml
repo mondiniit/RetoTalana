@@ -1,0 +1,18 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: django-app-active
+  namespace: retotalana
+  labels:
+    app: django-app
+spec:
+  type: ClusterIP
+  selector:
+    app: django-app
+    version: blue  # Cambiar esto a 'green' para cambiar la versión activa
+  ports:
+  - port: 80
+    targetPort: 8000
+    protocol: TCP
+    name: http
+

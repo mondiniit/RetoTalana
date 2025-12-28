@@ -1,0 +1,12 @@
+project_id      = "retotalana"
+region          = "us-central1"
+zone            = "us-central1-a"
+cluster_name    = "reto-talana-cluster"
+node_count      = 3
+machine_type    = "e2-medium"
+database_tier   = "db-f1-micro"
+database_version = "POSTGRES_15"
+environment     = "production"
+db_password     = "CHANGE_THIS_PASSWORD"
+domain_name     = "mondini-it.com"
+

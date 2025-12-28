@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: django-config
+  namespace: retotalana
+data:
+  DB_NAME: "retotalana_db"
+  DB_USER: "django_user"
+  DB_PORT: "5432"
+  DJANGO_SETTINGS_MODULE: "retotalana.settings"
+  DEBUG: "False"
+  ALLOWED_HOSTS: "*"
+  PORT: "8000"
+  GOOGLE_CLOUD_PROJECT: "PROJECT_ID" 
+

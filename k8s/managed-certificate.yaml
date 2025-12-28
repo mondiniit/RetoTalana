@@ -1,0 +1,9 @@
+apiVersion: networking.gke.io/v1
+kind: ManagedCertificate
+metadata:
+  name: django-app-ssl-cert
+  namespace: retotalana
+spec:
+  domains:
+    - your-domain.com  # Replace with your actual domain
+

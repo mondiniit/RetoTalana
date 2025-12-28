@@ -1,0 +1,8 @@
+Django==4.2.7
+psycopg2-binary==2.9.9
+gunicorn==21.2.0
+whitenoise==6.6.0
+python-decouple==3.8
+google-cloud-secret-manager==2.18.0
+google-cloud-sql-connector[pg8000]==1.11.0
+
